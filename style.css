@@ -69,7 +69,11 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 @media(max-width:640px){.blacksmithing-gallery{grid-template-columns:1fr}}
 
 .personal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;margin-top:24px;max-width:760px}
-.personal-photo-pair .blacksmithing-group-photo,.blacksmithing-gallery .blacksmithing-group-photo{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}
+.blacksmithing-gallery .blacksmithing-group-photo{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}
+.outside-class-photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.blacksmithing-group-crop{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:12px}
+.blacksmithing-group-crop img{position:absolute;top:0;left:-10.5%;width:138%;max-width:none;height:auto;transform:translateY(-24%)}
+@media(max-width:530px){.outside-class-photos{grid-template-columns:1fr}}
 
 .quasicrystal-figure{background:#fff}
 .quasicrystal-figure img{object-fit:contain}
@@ -78,3 +82,9 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 
 .tms-poster-photo{position:relative;overflow:hidden;aspect-ratio:7/6;max-width:640px;margin:20px 0;border-radius:8px}
 .tms-poster-photo img{position:absolute;top:0;left:-47%;width:213%;max-width:none;height:auto;transform:translateY(-15%)}
+.sure-poster-photo{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:5/3;object-fit:cover;object-position:center 80%;margin:20px 0;border-radius:8px}
+
+.cv-subheading{font-size:1.25rem;margin-top:24px}
+.cv-project-list{display:grid;gap:8px;margin:12px 0 0;padding-left:1.25rem;color:var(--muted)}
+.cv-project-list strong{color:var(--ink)}
+.cv-project-list li::marker{color:var(--accent)}
