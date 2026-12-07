@@ -51,12 +51,19 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 .gameboy-card-photo img{object-position:center 58%}
 
 .budatec-press img{object-position:center 43%}
-.budatec-full-photo{display:block;width:100%;height:auto;border-radius:4px}
-.budatec-press-photo{max-width:405px}
-.budatec-copper-photo{max-width:540px}
+.budatec-full-photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:4px}
+.budatec-press-photo{max-width:405px;aspect-ratio:5/7;object-position:center 32%}
+.budatec-copper-photo{max-width:540px;aspect-ratio:9/10;object-position:center 56%}
 .budatec-figure{margin:20px 0 0}
 .budatec-figure figcaption{color:var(--muted);font-size:.85rem;margin-top:8px}
 .budatec-pressure-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .budatec-film{position:relative;aspect-ratio:1;overflow:hidden;border-radius:4px}
 .budatec-film img{position:absolute;top:0;width:192%;max-width:none;height:auto;left:-55%;transform:translateY(-48%)}
 .budatec-film-lower img{transform:translateY(-49%)}
+
+.blacksmithing-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:860px;margin-bottom:32px}
+.blacksmithing-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.blacksmithing-gallery img:first-child,.blacksmithing-card img{object-position:center 25%}
+@media(max-width:640px){.blacksmithing-gallery{grid-template-columns:1fr}}
+
+.personal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;margin-top:24px;max-width:760px}
