@@ -70,7 +70,9 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 
 .personal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;margin-top:24px;max-width:760px}
 .blacksmithing-gallery .blacksmithing-group-photo{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}
-.outside-class-photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.outside-class{align-items:start;gap:24px 16px}
+@media(min-width:801px){.details.outside-class{grid-template-columns:minmax(0,3fr) minmax(0,5fr)}}
+.outside-class .outside-class-photos{margin-top:0;max-width:none}
 .blacksmithing-group-crop{position:relative;overflow:hidden;width:100%;min-width:0;aspect-ratio:4/3;border-radius:12px}
 .blacksmithing-group-crop img{position:absolute;top:0;left:-10.5%;width:138%;max-width:none;height:auto;transform:translateY(-24%)}
 @media(max-width:530px){.outside-class-photos{grid-template-columns:1fr}}
