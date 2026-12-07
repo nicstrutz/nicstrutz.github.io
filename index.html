@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Nic-Alexander Strutz — materials science and engineering portfolio." name="description"/><title>Engineering portfolio | Nic Strutz</title><meta name="google-site-verification" content="KjBE-8KlFuz2CvK3Enk9rEFyxhK-Tq1QX6SdVMShh0A" />
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('ns-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script><link href="style.css" rel="stylesheet"/><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/></head><body>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('ns-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script><link href="style.css" rel="stylesheet"/><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <nav aria-label="Main navigation" class="nav">
@@ -16,7 +16,7 @@
 <a class="all-link" href="work.html">All work</a>
 <a href="projects/quasicrystals.html">Quasicrystal solidification</a>
 <a href="projects/bisb.html">Bi–Sb single-crystal growth</a>
-<a href="projects/semiconductor.html">Semiconductor processing</a>
+<a href="projects/semiconductor.html">Semiconductor Sintering (budatec GmbH)</a>
 <a href="projects/blacksmithing.html">Michigan Blacksmithing Club</a>
 <a href="projects/bmw.html">BMW Group</a>
 <a href="projects/reiser.html">Reiser Simulation &amp; Training</a></div></div>
@@ -36,13 +36,13 @@
 <div class="hero-social">
 <a href="https://www.linkedin.com/in/nic-alexander-strutz/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
 <a href="https://github.com/nicstrutz" rel="noopener noreferrer" target="_blank">GitHub</a></div></div>
-<div class="crystal-stage">
-<div class="stage-top">
-<small>NS / 001</small>
-<small>Decagonal geometry</small></div><canvas aria-label="Interactive illustrative decagonal crystal. Drag or use arrow keys to rotate." id="crystal" role="img" tabindex="0">Illustrative decagonal crystal</canvas><button class="stage-control" id="rotation" type="button">Pause rotation</button>
-<div class="stage-bottom">
-<small>Drag to rotate · arrow keys</small>
-<small>Procedural model / not scan data</small></div></div>
+<div class="model-stage hero-model" data-stl="assets/models/gameboy-exploded.stl">
+<div class="stage-top"><small>CAD / 3D</small><small>Exploded handheld assembly</small></div>
+<div class="model-viewport" tabindex="0" aria-label="Interactive Exploded handheld assembly. Drag to rotate; arrow keys rotate; scroll to zoom."></div>
+<p class="model-status" role="status">Loading 3D model…</p>
+<div class="model-controls"><button type="button" data-rotate>Pause rotation</button><button type="button" data-reset>Reset view</button></div>
+<div class="stage-bottom"><small>Drag to rotate · scroll to zoom</small></div>
+</div>
 </section>
 <section class="section" id="work">
 <div class="section-head reveal">
@@ -75,7 +75,7 @@
 <div class="project-meta">
 <div>
 <small>Industry · Process engineering</small>
-<h3>Semiconductor processing</h3></div><span aria-hidden="true" class="arrow">↗</span></div>
+<h3>Semiconductor Sintering (budatec GmbH)</h3></div><span aria-hidden="true" class="arrow">↗</span></div>
 <p>Laboratory testing of vacuum soldering and pressure-assisted sintering for semiconductor applications.</p></a></div>
 <div class="actions">
 <a class="pill" href="work.html">View all work</a></div>
@@ -113,19 +113,19 @@
 <a class="pill" href="cv.html">View CV page</a></div>
 <div class="timeline">
 <article>
-<small>2026–</small>
+<small>Summer 2026–now</small>
 <div>
 <h3>University of Michigan · Goldman Group</h3>
 <p>Growing high-quality bulk Bi–Sb crystals using the Bridgman–Stockbarger method.</p></div>
 </article>
 <article>
-<small>2025–</small>
+<small>Fall 2025–now</small>
 <div>
 <h3>University of Michigan · Shahani Group</h3>
 <p>Analyzing growth rates of aluminum-based decagonal quasicrystals along periodic and aperiodic directions.</p></div>
 </article>
 <article>
-<small>2025</small>
+<small>Summer 2025</small>
 <div>
 <h3>budatec GmbH · Berlin</h3>
 <p>Laboratory testing of vacuum soldering and pressure-assisted sintering for semiconductor applications. Independent projects on sintering-mat pressure distribution and copper deposition.</p></div>
@@ -172,4 +172,4 @@
 <a href="https://github.com/nicstrutz" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
 <a href="#main">Back to top ↑</a>
 </footer>
-<script defer="" src="script.js"></script></body></html>
+<script defer="" src="script.js"></script><script type="module" src="stl-viewer.js"></script></body></html>
