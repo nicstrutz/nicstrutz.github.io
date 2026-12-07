@@ -51,6 +51,8 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 .gameboy-card-photo img{object-position:center 58%}
 
 .budatec-press img{object-position:center 43%}
+#work .budatec-press{aspect-ratio:8/7}
+#work .budatec-press img{object-position:center 24%}
 .budatec-full-photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:4px}
 .budatec-press-photo{max-width:405px;aspect-ratio:5/7;object-position:center 32%}
 .budatec-copper-photo{max-width:540px;aspect-ratio:9/10;object-position:center 56%}
@@ -67,3 +69,12 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 @media(max-width:640px){.blacksmithing-gallery{grid-template-columns:1fr}}
 
 .personal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px;margin-top:24px;max-width:760px}
+.personal-photo-pair .blacksmithing-group-photo,.blacksmithing-gallery .blacksmithing-group-photo{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}
+
+.quasicrystal-figure{background:#fff}
+.quasicrystal-figure img{object-fit:contain}
+.project:hover .quasicrystal-figure img{transform:none}
+.page .quasicrystal-figure{aspect-ratio:1368/610}
+
+.tms-poster-photo{position:relative;overflow:hidden;aspect-ratio:7/6;max-width:640px;margin:20px 0;border-radius:8px}
+.tms-poster-photo img{position:absolute;top:0;left:-47%;width:213%;max-width:none;height:auto;transform:translateY(-15%)}
