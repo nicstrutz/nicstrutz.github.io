@@ -29,3 +29,19 @@
 
 .publication h2{font-size:1.4rem;margin:8px 0}
 .publication .actions{margin-top:16px}
+
+.about-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,36%);align-items:center;gap:clamp(24px,5vw,64px);margin-bottom:40px}
+.about-intro .lede{margin-bottom:0}
+.about-portrait{width:100%;max-width:420px;justify-self:end}
+@media(max-width:640px){
+  .about-intro{grid-template-columns:minmax(0,1fr)}
+  .about-portrait{justify-self:start}
+}
+
+.handheld-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.handheld-gallery img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 60%;border-radius:12px}
+.handheld-gallery img + img{object-position:50% 44%}
+@media(max-width:640px){.handheld-gallery{grid-template-columns:1fr}}
+
+.hero-model-project{min-width:0;display:grid;gap:16px}
+.hero-model-project > .pill{justify-self:center}
