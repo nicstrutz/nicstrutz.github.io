@@ -13,4 +13,4 @@ Open the repository folder in VS Code. Use Cmd+Shift+F to search for an exact ph
 - script.js: generated interactive labels and behavior
 - style.css: design
 
-CV: assets/cv.pdf. Photos: see assets/photos/README.md. Keep your own photos and CV when copying updates. Remove old projects/liquid-trees.html, projects/spark.html, projects/sneaker-impact.html and assets/liquid-trees.svg from your existing repository manually. Preview with python3 -m http.server 8000, then commit and push.
+CV: assets/nicstrutz_cv.pdf. Photos: see assets/photos/README.md. Keep your own photos and CV when copying updates. Remove old projects/liquid-trees.html, projects/spark.html, projects/sneaker-impact.html and assets/liquid-trees.svg from your existing repository manually. Preview with python3 -m http.server 8000, then commit and push.
