@@ -28,7 +28,7 @@
 <main class="wrap page" id="main">
 <a class="eyebrow" href="../work.html">All work</a>
 <h1>Bi–Sb single-crystal growth</h1>
-<p class="lede">Growing high-quality bulk Bi–Sb crystals using the Bridgman–Stockbarger method.</p>
+<p class="lede">Growing high-quality bulk Bi–Sb crystals using the Bridgman–Stockbarger method · Ann Arbor · Summer 2026–present</p>
 <div class="visual photo-tile">
 <img alt="Illustrative concept schematic" src="../assets/bisb.svg"/>
 <img alt="Bi–Sb single-crystal growth project photograph" data-optional-src="../assets/photos/bisb.jpg" hidden=""/></div>
@@ -43,8 +43,11 @@
 <p>The method uses a controlled temperature gradient and translation to promote crystal growth. I presented my findings at the SURE research presentation.</p></div>
 </section>
 <section class="demo"><span class="eyebrow">Interactive schematic / illustrative only</span>
-<h3 style="margin:12px 0">Moving solidification front</h3>
-<p class="body-copy">Move the slider to explore an idealized solid–liquid interface advancing through an ampoule. This is not a simulation or experimental measurement.</p><canvas aria-label="Diagram of an advancing solid-liquid interface" id="growth-demo" role="img"></canvas><label class="demo-label" for="growth-slider"><span>Illustrative progress</span><output id="growth-value">35%</output></label><input id="growth-slider" max="100" min="0" type="range" value="35"/>
+<h3 style="margin:12px 0">Bridgman–Stockbarger furnace</h3>
+<p class="body-copy" id="growth-description">Move the slider to raise the furnace around the stationary ampoule. As the hot zone rises, the alloy cools and solidifies from the bottom up. The dashed line marks the boundary between solid and liquid alloy.</p>
+<canvas id="growth-demo" role="img" aria-label="Moving two-zone furnace surrounding a stationary ampoule" aria-describedby="growth-description"></canvas>
+<label class="demo-label" for="growth-slider"><span>Furnace travel upward</span><output id="growth-value" for="growth-slider">35%</output></label>
+<input id="growth-slider" max="100" min="0" type="range" value="35" aria-describedby="growth-description"/>
 </section>
 <section class="details">
 <h2>More to explore</h2>
