@@ -23,6 +23,7 @@
     const sampleX = center - sampleWidth / 2;
     const sampleTop = height * 0.44;
     const sampleBottom = height * 0.82;
+    const tipShoulder = sampleBottom - sampleWidth * 0.55;
     const travel = slider.valueAsNumber / 100;
     const front = sampleBottom - (sampleBottom - sampleTop) * travel;
     const hotHeight = height * 0.38;
@@ -44,28 +45,36 @@
     context.fillText('Hot zone', zoneLabelX, front - hotHeight / 2, sampleX - furnaceX - 4);
     context.fillText('Cool zone', zoneLabelX, front + coolHeight / 2, sampleX - furnaceX - 4);
 
+    context.beginPath();
+    context.moveTo(sampleX, sampleTop);
+    context.lineTo(sampleX + sampleWidth, sampleTop);
+    context.lineTo(sampleX + sampleWidth, tipShoulder);
+    context.lineTo(center, sampleBottom);
+    context.lineTo(sampleX, tipShoulder);
+    context.closePath();
+    context.save();
+    context.clip();
     context.fillStyle = '#ffba62';
     context.fillRect(sampleX, sampleTop, sampleWidth, front - sampleTop);
     context.fillStyle = '#aacfe9';
     context.fillRect(sampleX, front, sampleWidth, sampleBottom - front);
-    context.strokeStyle = ink;
-    context.lineWidth = 2;
-    context.strokeRect(sampleX, sampleTop, sampleWidth, sampleBottom - sampleTop);
-
     context.strokeStyle = '#263446';
     context.setLineDash([4, 3]);
-    context.beginPath();
-    context.moveTo(sampleX, front);
-    context.lineTo(sampleX + sampleWidth, front);
+    const interfaceLine = new Path2D();
+    interfaceLine.moveTo(sampleX, front);
+    interfaceLine.lineTo(sampleX + sampleWidth, front);
+    context.stroke(interfaceLine);
+    context.restore();
+    context.strokeStyle = ink;
+    context.lineWidth = 2;
     context.stroke();
-    context.setLineDash([]);
 
     context.fillStyle = '#172536';
     if (front - sampleTop > 22) {
       context.fillText('Liquid', center, (sampleTop + front) / 2, sampleWidth - 6);
     }
-    if (sampleBottom - front > 22) {
-      context.fillText('Solid', center, (front + sampleBottom) / 2, sampleWidth - 6);
+    if (tipShoulder - front > 22) {
+      context.fillText('Solid', center, (front + tipShoulder) / 2, sampleWidth - 6);
     }
     context.fillStyle = ink;
     context.fillText('Stationary ampoule', center, height * 0.98);

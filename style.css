@@ -45,3 +45,15 @@
 
 .hero-model-project{min-width:0;display:grid;gap:16px}
 .hero-model-project > .pill{justify-self:center}
+
+.gameboy-card-photo img{object-position:center 58%}
+
+.budatec-press img{object-position:center 43%}
+.budatec-copper{aspect-ratio:5/4}
+.budatec-copper img{object-position:center 57%}
+.budatec-figure{margin:20px 0 0}
+.budatec-figure figcaption{color:var(--muted);font-size:.85rem;margin-top:8px}
+.budatec-pressure-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.budatec-film{position:relative;aspect-ratio:1;overflow:hidden;border-radius:4px}
+.budatec-film img{position:absolute;top:0;width:192%;max-width:none;height:auto;left:-55%;transform:translateY(-48%)}
+.budatec-film-lower img{transform:translateY(-49%)}
