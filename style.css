@@ -90,3 +90,11 @@ html[data-theme=dark]{color-scheme:dark;--bg:#101b32;--ink:#edf3ff;--muted:#b0bf
 .cv-project-list{display:grid;gap:8px;margin:12px 0 0;padding-left:1.25rem;color:var(--muted)}
 .cv-project-list strong{color:var(--ink)}
 .cv-project-list li::marker{color:var(--accent)}
+
+.courses { list-style: none; margin: 0; padding: 0; }
+.courses li { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1rem; align-items: baseline; }
+.courses li + li { margin-top: .8rem; }
+.courses span { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) {
+  .courses li { grid-template-columns: 1fr; }
+}
